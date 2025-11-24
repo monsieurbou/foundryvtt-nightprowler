@@ -1,0 +1,25 @@
+{
+  "id": "nightprowler",
+  "title": "Nightprowler première édition",
+  "description": "Le système Nightprowler première édition pour FoundryVTT !",
+  "version": "2511.0000",
+  "compatibility":
+  {
+    "minimum": "13",
+    "verified": "13.350",
+    "maximum": "13"
+  },
+  "authors": [
+    {
+      "name": "MonsieurBou",
+      "discord": "monsieurbou"
+    }
+  ],
+  "languages": [
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/fr.json"
+    }
+  ]
+}
